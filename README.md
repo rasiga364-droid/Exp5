@@ -18,15 +18,23 @@ v)Package Diagram
 
 vi)Sequence Diagram
 
+
 # DIAGRAMS:
 
+
 # Usecase Diagram
+
+<img width="918" height="660" alt="image" src="https://github.com/user-attachments/assets/1bfea86b-7dbf-4e94-ab64-9c9778075aaa" />
 
 
 # Class Diagram
 
+<img width="855" height="567" alt="image" src="https://github.com/user-attachments/assets/a1a4bd2e-1746-428a-b0e5-ad61fcc90e70" />
+
 
 # Activity Diagram
+
+<img width="1372" height="971" alt="image" src="https://github.com/user-attachments/assets/c529507d-8c97-479f-a751-d91cb7d2dfca" />
 
 
 # Communication Diagram
